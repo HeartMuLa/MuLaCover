@@ -27,6 +27,14 @@ from melody/chord MIDI.
 
 🎵 Want to make covers and remixes without setting anything up? Try **[heartmula.com/mulacover](https://heartmula.com/mulacover?utm_source=github&utm_medium=readme&utm_campaign=mulacover_highlight)** in your browser.
 
+**Online tools from the HeartMuLa team** (free to try, nothing to install):
+- [AI cover song generator](https://heartmula.com/ai-cover-song-generator)
+- [Change a song's genre](https://heartmula.com/change-song-genre-ai)
+- [Sing a song in another language](https://heartmula.com/sing-a-song-in-another-language)
+- [Change song lyrics and keep the original voice](https://heartmula.com/change-song-lyrics)
+- [Remix a song into a new style](https://heartmula.com/ai-song-remixer)
+
+
 ---
 
 ## 📊 Results
